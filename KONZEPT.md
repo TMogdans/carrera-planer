@@ -59,18 +59,24 @@ ein exakter Vergleich ohne Millimeter-Toleranz.
   markiert ist.
 - **Offen:** Lücke zwischen Ende und Start, angezeigt als Versatz in mm und Winkel.
 
-**Baugruppen.** Manche Elemente bestehen aus mehreren Katalogteilen. Beispiel Steilkehre: 4
-K-Teile plus zwei normale 1/90°-Kurven, die oben als steile 180°-Kehre angesteckt werden. Im
-Editor ist eine Baugruppe ein einzelnes Element mit Eingang und Ausgang; im Bestand verbraucht
-sie alle ihre Teile. Die Steilkehre nimmt also zwei der acht 1/90°-Kurven weg. Auch der Looping
-ist eine Baugruppe (8 L-Teile).
+**Baugruppen.** Manche Elemente bestehen aus mehreren Katalogteilen. Im Editor ist eine Baugruppe
+ein einzelnes Element mit Eingang und Ausgang; im Bestand verbraucht sie alle ihre Teile. Beispiel
+Looping (8 L-Teile): ein voller Kreis, dessen Ausgang in gleicher Richtung 114 mm seitlich versetzt
+liegt, links oder rechts wählbar.
+
+**Steilkehre** ist keine feste Baugruppe, sondern wird frei gebaut: Rampe, beliebige Teile, Rampe.
+Eine Rampe besteht aus 2 einspurigen K-Teilen nebeneinander und liegt in der Draufsicht wie eine
+Gerade 171. Weil die beiden Rampen spiegelbildlich sind, entspricht die Endlage der flach gelegten
+Folge; die übliche Kehre (Rampe, 2 × Kurve 1/90°, Rampe) endet 342 mm seitlich versetzt mit
+umgekehrter Richtung. Der geneigte Abschnitt ist in der Zeichnung nach vorn verzerrt. Ob eine Kehre
+real aufbaubar ist, prüft der Planer nicht.
 
 **Höhe** gibt es in Version 1 nur als Markierung (Teil ist erhöht / ist Brücke / ist Loop). Eine
 markierte Überschneidung ist erlaubt, eine unmarkierte ist ein Fehler.
 
-**Teile mit unbekannten Maßen** (Looping, Steilkehre, Steilkurve 1/45°, Wireless-Anschluss) gehen als Blackbox ein:
-Versatz und Drehung zwischen Eingang und Ausgang, von uns gemessen. Bis dahin sind sie im Katalog
-als „Maße fehlen“ gekennzeichnet und nicht verwendbar.
+**Vermessen** (#1, 2026-11-28): Die Steilkurve 1/45° hat die Geometrie der Kurve 1/45° (Radius 171),
+der Wireless-Anschluss die der Geraden 114; beide sind im Katalog. Looping und K-Teil sind
+vermessen, ihre Umsetzung folgt; bis dahin sind sie als „Maße fehlen“ gekennzeichnet.
 
 **Prägungen.** Manche Teile haben keine eigene Artikelnummer (z. B. das K-Teil der Steilkehre). Auf
 den Teilen ist aber eine Form- oder Teilenummer eingeprägt (z. B. `141903-1B` am K-Teil,
@@ -133,7 +139,6 @@ Der exakte Kern macht das „schließt?“ billig. Interessant wird es mit deutl
 
 ## Offen
 
-1. Vermessen: Looping und Steilkehre (jeweils Lage des Ausgangs relativ zum Eingang auf dem
-   Boden), Steilkurve 1/45° (Radius). → #1
+1. Looping (Versatz ±114) und Rampe (2 K-Teile) in Katalog und Editor umsetzen; Maße in #1.
 2. Inhalt Ausbauset 1 am Karton bestätigen (Händlerangabe: 2× Kurve 1/90°, 2× Spurwechsel,
    2× Gerade 342). → #2
